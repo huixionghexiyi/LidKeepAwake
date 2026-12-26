@@ -1,0 +1,10 @@
+# Build artifacts & caches
+.build/
+LidKeepAwake.app/
+ac-clamshell-keepawake
+*.o
+*.dSYM/
+
+# macOS metadata
+.DS_Store
+._*
