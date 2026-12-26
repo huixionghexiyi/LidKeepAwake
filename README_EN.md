@@ -6,6 +6,10 @@ A minimal, zero-dependency native macOS utility that **keeps your MacBook awake 
 
 Includes a **Menu Bar Control Center** and an **official macOS WidgetKit Desktop Widget** (Small & Medium sizes, natively placeable anywhere on your desktop or Notification Center).
 
+<p align="center">
+  <img src="assets/desktop-widget.jpg" alt="LidKeepAwake Official macOS Desktop Widget" width="680" />
+</p>
+
 ---
 
 ## Why LidKeepAwake?

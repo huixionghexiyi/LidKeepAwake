@@ -6,6 +6,10 @@
 
 同时内置 **顶部菜单栏控制中心** 与 **macOS 官方 WidgetKit 桌面小组件**（支持小号 / 中号原生尺寸，可自由拖放到桌面任意位置或通知中心）。
 
+<p align="center">
+  <img src="assets/desktop-widget.jpg" alt="LidKeepAwake macOS 官方桌面小组件预览" width="680" />
+</p>
+
 ---
 
 ## 为什么做这个工具？
